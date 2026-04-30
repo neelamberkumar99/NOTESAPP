@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>My Notes</h1>
+      <p class="subtitle">Keep track of your thoughts and ideas</p>
+    </div>
+
+    <div class="input-section">
+      <textarea
+        id="noteInput"
+        placeholder="Write your note here..."
+        rows="4"
+      ></textarea>
+      <button id="addBtn" class="btn-add">Add Note</button>
+    </div>
+
+    <div class="notes-section">
+      <h2>Your Notes</h2>
+      <div id="notesList" class="notes-list">
+        <!-- Notes will be dynamically inserted here -->
+      </div>
+      <div id="emptyMessage" class="empty-message">
+        No notes yet. Create one to get started!
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
